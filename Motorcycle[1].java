@@ -1,0 +1,25 @@
+/** A motorcycle that may or may not have a sidecar. */
+public class Motorcycle extends Vehicle {
+    private final boolean hasSidecar;
+
+    public Motorcycle(String brand, int year, boolean hasSidecar, Driver driver) {
+        super(brand, year, driver);
+        this.hasSidecar = hasSidecar;
+    }
+
+    @Override
+    public void startEngine() {
+        System.out.println("Motorcycle engine started.");
+    }
+
+    @Override
+    public void stopEngine() {
+        System.out.println("Motorcycle engine stopped.");
+    }
+
+    @Override
+    public void displayInfo() {
+        super.displayInfo();
+        System.out.println("Type: Motorcycle | Sidecar: " + (hasSidecar ? "Yes" : "No"));
+    }
+}

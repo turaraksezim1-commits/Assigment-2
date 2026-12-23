@@ -1,0 +1,41 @@
+classDiagram
+    class Vehicle {
+        <<abstract>>
+        -String brand
+        -int year
+        -Driver driver
+        +startEngine()*
+        +stopEngine()*
+        +displayInfo()
+        +getDriver()
+        +setDriver(Driver)
+    }
+    class Car {
+        -int doors
+        -String fuelType
+        +startEngine()
+        +stopEngine()
+        +displayInfo()
+    }
+    class Motorcycle {
+        -boolean hasSidecar
+        +startEngine()
+        +stopEngine()
+        +displayInfo()
+    }
+    class Truck {
+        -double capacity
+        -int numAxles
+        +startEngine()
+        +stopEngine()
+        +displayInfo()
+    }
+    class Driver {
+        -String name
+        -String licenseNumber
+        +displayDriverInfo()
+    }
+    Vehicle <|-- Car
+    Vehicle <|-- Motorcycle
+    Vehicle <|-- Truck
+    Vehicle o-- "0..1" Driver : assigned driver

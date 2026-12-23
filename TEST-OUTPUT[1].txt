@@ -1,0 +1,25 @@
+=== VEHICLE MANAGEMENT SYSTEM ===
+
+Car engine started with a key or push button.
+Vehicle: Toyota (2022)
+Type: Car | Doors: 4 | Fuel: Hybrid
+Car engine stopped.
+Assigned driver:
+Driver: Alex Morgan | License: KZ-123456
+
+Motorcycle engine started.
+Vehicle: Honda (2021)
+Type: Motorcycle | Sidecar: No
+Motorcycle engine stopped.
+Assigned driver:
+Driver: Alex Morgan | License: KZ-123456
+
+Truck diesel engine started.
+Vehicle: Volvo (2020)
+Type: Truck | Capacity: 18.5 tons | Axles: 3
+Truck engine stopped.
+Assigned driver:
+Driver: Sam Taylor | License: KZ-654321
+
+=== ASSOCIATION CHECK ===
+The same Driver object (Alex Morgan) is assigned to both the car and motorcycle.
